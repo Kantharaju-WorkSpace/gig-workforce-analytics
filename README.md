@@ -25,7 +25,7 @@ The study focuses on income patterns, financial well-being, job satisfaction, wo
 - Data Collection: Structured Questionnaire
 - Sample Size: 201 Respondents
 - Primary Data: Questionnaire responses
-- Secondary Data: Research papers, journals and reports.
+
 
 ## Statistical Techniques
 - Frequency Analysis
@@ -47,5 +47,5 @@ The study focuses on income patterns, financial well-being, job satisfaction, wo
 The study provides insights into gig workers' financial conditions, job satisfaction and working challenges. It also offers recommendations for improving income security, safety, savings and working conditions.
 
 
-MBA – Business Analytics
+
 
